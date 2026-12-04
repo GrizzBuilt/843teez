@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-04T15:00:01.636Z",
-  "count": 3,
+  "generatedAt": "2026-12-04T15:30:01.628Z",
+  "count": 2,
   "completedCount": 10,
   "orders": [
     {
-      "orderNumber": "843-2026-0115",
-      "customer": "A.Jordan",
-      "status": "Ready for Pickup",
-      "createdAt": "2026-11-15 17:40:48",
-      "updatedAt": "2026-12-03 12:31:16",
-      "completedAt": null
-    },
-    {
       "orderNumber": "843-2026-0116",
       "customer": "Bourbon Steet Ballroom",
-      "status": "In Production",
+      "status": "Ready for Pickup",
       "createdAt": "2026-11-21 21:14:04",
-      "updatedAt": "2026-11-29 12:47:45",
+      "updatedAt": "2026-12-04 15:27:02",
       "completedAt": null
     },
     {
       "orderNumber": "843-2026-0117",
       "customer": "M. Sweatman",
-      "status": "Order Received",
+      "status": "In Production",
       "createdAt": "2026-11-30 12:53:28",
-      "updatedAt": "2026-11-30 23:32:41",
+      "updatedAt": "2026-12-04 15:27:16",
       "completedAt": null
     }
   ],
   "recentlyCompleted": [
+    {
+      "orderNumber": "843-2026-0115",
+      "customer": "A.Jordan",
+      "status": "Completed",
+      "createdAt": "2026-11-15 17:40:48",
+      "updatedAt": "2026-12-04 15:27:10",
+      "completedAt": "2026-12-04T15:27:10.376Z"
+    },
     {
       "orderNumber": "843-2026-0111",
       "customer": "Dew-itt RIght Construction",
@@ -100,14 +100,6 @@
       "createdAt": "2026-11-04 00:08:13",
       "updatedAt": "2026-11-11 20:14:21",
       "completedAt": "2026-11-11T20:14:21.643Z"
-    },
-    {
-      "orderNumber": "843-2026-0110",
-      "customer": "The Weavers",
-      "status": "Completed",
-      "createdAt": "2026-10-29 22:25:23",
-      "updatedAt": "2026-11-07 16:44:45",
-      "completedAt": "2026-11-07T16:44:45.966Z"
     }
   ]
 }
