@@ -1,16 +1,8 @@
 {
-  "generatedAt": "2026-12-05T12:30:01.645Z",
-  "count": 2,
+  "generatedAt": "2026-12-05T13:00:01.638Z",
+  "count": 1,
   "completedCount": 10,
   "orders": [
-    {
-      "orderNumber": "843-2026-0116",
-      "customer": "Bourbon Steet Ballroom",
-      "status": "Ready for Pickup",
-      "createdAt": "2026-11-21 21:14:04",
-      "updatedAt": "2026-12-04 15:27:02",
-      "completedAt": null
-    },
     {
       "orderNumber": "843-2026-0117",
       "customer": "M. Sweatman",
@@ -21,6 +13,14 @@
     }
   ],
   "recentlyCompleted": [
+    {
+      "orderNumber": "843-2026-0116",
+      "customer": "Bourbon Steet Ballroom",
+      "status": "Completed",
+      "createdAt": "2026-11-21 21:14:04",
+      "updatedAt": "2026-12-05 12:31:41",
+      "completedAt": "2026-12-05T12:31:41.019Z"
+    },
     {
       "orderNumber": "843-2026-0115",
       "customer": "A.Jordan",
@@ -92,14 +92,6 @@
       "createdAt": "2026-10-07 10:22:00",
       "updatedAt": "2026-11-11 20:14:23",
       "completedAt": "2026-11-11T20:14:23.123Z"
-    },
-    {
-      "orderNumber": "843-2026-0112",
-      "customer": "Myrtle Party & Fun Rentals LLC",
-      "status": "Completed",
-      "createdAt": "2026-11-04 00:08:13",
-      "updatedAt": "2026-11-11 20:14:21",
-      "completedAt": "2026-11-11T20:14:21.643Z"
     }
   ]
 }
