@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T11:30:01.637Z",
-  "count": 1,
+  "generatedAt": "2026-12-14T12:30:01.631Z",
+  "count": 2,
   "completedCount": 10,
   "orders": [
     {
@@ -9,6 +9,14 @@
       "status": "Order Received",
       "createdAt": "2026-12-13 12:50:44",
       "updatedAt": "2026-12-13 12:50:44",
+      "completedAt": null
+    },
+    {
+      "orderNumber": "843-2026-0119",
+      "customer": "Jenny Lynn Photography",
+      "status": "Order Received",
+      "createdAt": "2026-12-14 12:23:13",
+      "updatedAt": "2026-12-14 12:23:13",
       "completedAt": null
     }
   ],
