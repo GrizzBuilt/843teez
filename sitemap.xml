@@ -91,7 +91,7 @@
   <!-- Conversion page -->
   <url>
     <loc>https://843teez.com/quote.html</loc>
-    <lastmod>2026-06-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -99,7 +99,7 @@
   <!-- Blog index -->
   <url>
     <loc>https://843teez.com/blog.html</loc>
-    <lastmod>2026-06-15</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -199,7 +199,7 @@
   <!-- FAQ -->
   <url>
     <loc>https://843teez.com/faq</loc>
-    <lastmod>2026-06-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -214,17 +214,18 @@
 
   <url>
     <loc>https://843teez.com/ordering-turnaround</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://843teez.com/blog-planning-your-custom-shirt-order.html</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://843teez.com/blog-fat-cherry-soda-shop.html</loc>
+    <lastmod>2026-12-09</lastmod>
   </url>
 </urlset>
