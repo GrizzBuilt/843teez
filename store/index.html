@@ -309,7 +309,6 @@
 
     const renderProducts = () => {
       const grid = document.getElementById('product-grid');
-      let productSchema = [];
 
       const filteredProducts = activeFilter === 'all'
         ? allProducts
@@ -354,23 +353,6 @@
         const imageCount = product.imageUrls.length;
 
         const initialType = product.product_options[0];
-        const initialPrice = APPAREL_BASE_PRICES[initialType] || product.price || 0.00;
-
-        productSchema.push({
-          "@context": "https://schema.org",
-          "@type": "Product",
-          "name": product.name,
-          "image": product.imageUrls[0],
-          "description": `Custom ${initialType} with the ${product.name} design. Printed locally in Conway, SC.`,
-          "brand": { "@type": "Brand", "name": "843 Teez" },
-          "offers": {
-            "@type": "Offer",
-            "url": "https://843teez.com/store/index.html",
-            "priceCurrency": "USD",
-            "price": initialPrice.toFixed(2),
-            "availability": "https://schema.org/InStock"
-          }
-        });
 
         return `
           <div class="bg-white p-4 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 border border-gray-100">
@@ -424,14 +406,6 @@
         `;
       }).join('');
 
-      const existingSchema = document.querySelector('script[type="application/ld+json"][data-dynamic]');
-      if (existingSchema) existingSchema.remove();
-
-      const script = document.createElement('script');
-      script.type = 'application/ld+json';
-      script.setAttribute('data-dynamic', 'true');
-      script.textContent = JSON.stringify(productSchema);
-      document.head.appendChild(script);
     };
 
     const updateCartSummary = () => {
