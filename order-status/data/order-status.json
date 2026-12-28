@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T11:30:01.646Z",
-  "count": 1,
+  "generatedAt": "2026-12-28T12:30:01.640Z",
+  "count": 2,
   "completedCount": 10,
   "orders": [
     {
@@ -10,9 +10,25 @@
       "createdAt": "2026-12-14 12:23:13",
       "updatedAt": "2026-12-24 11:26:56",
       "completedAt": null
+    },
+    {
+      "orderNumber": "843-2026-0121",
+      "customer": "Conway Quilters",
+      "status": "Order Received",
+      "createdAt": "2026-12-28 12:10:08",
+      "updatedAt": "2026-12-28 12:10:08",
+      "completedAt": null
     }
   ],
   "recentlyCompleted": [
+    {
+      "orderNumber": "843-2026-0120",
+      "customer": "Lefevre Bikes",
+      "status": "Completed",
+      "createdAt": "2026-12-28 12:07:42",
+      "updatedAt": "2026-12-28 12:07:56",
+      "completedAt": "2026-12-28T12:07:56.006Z"
+    },
     {
       "orderNumber": "843-2026-0118",
       "customer": "Roberta",
@@ -84,14 +100,6 @@
       "createdAt": "2026-11-08 19:26:59",
       "updatedAt": "2026-11-16 22:29:01",
       "completedAt": "2026-11-16T22:29:01.307Z"
-    },
-    {
-      "orderNumber": "843-2026-0105",
-      "customer": "Conway Quilters",
-      "status": "Completed",
-      "createdAt": "2026-10-10 18:52:48",
-      "updatedAt": "2026-11-16 22:28:57",
-      "completedAt": "2026-11-16T22:28:57.122Z"
     }
   ]
 }
